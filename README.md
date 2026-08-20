@@ -20,8 +20,6 @@ CRIF is a dexterous hammer-grasping framework that combines a probabilistic hamm
 - ACFQL generates a five-step action chunk for smoother and more sample-efficient control.
 - The reward encourages orientation alignment and useful tactile contact while penalizing excessive pressure.
 
-The released environment uses a 69-dimensional observation, a 16-dimensional hand action, and a 300-step episode.
-
 ## Simulation Results
 
 ![Simulation learning curves for CRIF and baselines](docs/assets/readme/simulation-learning-curves.png)
